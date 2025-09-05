@@ -24,6 +24,7 @@
     "devnet": "clarinet devnet start",
     "deploy:devnet": "clarinet deployments apply -p deployments/devnet.devnet-plan.yaml",
     "lint": "eslint tests/**/*.ts",
+    "lint:fix": "eslint tests/**/*.ts --fix",
     "format": "prettier --write \"**/*.{ts,js,json,md}\"",
     "clean": "rm -rf .cache coverage costs-reports.json"
   },
